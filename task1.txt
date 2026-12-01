@@ -1,0 +1,19 @@
+(4521, 17)
+y
+no     4000
+yes     521
+Name: count, dtype: int64
+Training: 3616 Testing: 905
+Confusion matrix:
+ [[756  45]
+ [ 97   7]]
+Precision: 0.135
+Recall: 0.067
+F1: 0.09
+ROC-AUC: 0.532
+
+False Positive (FP):
+Model predicts yes, but the customer actually says no.
+
+False Negative (FN):
+Model predicts no, but the customer actually says yes.

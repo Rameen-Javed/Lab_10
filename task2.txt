@@ -1,0 +1,27 @@
+Dataset rows: 4521
+Training: 3616 Testing: 905
+
+Decision Tree (max_depth=4)
+Confusion matrix:
+ [[800   1]
+ [104   0]]
+Precision: 0.0
+Recall: 0.0
+F1-score: 0.0
+ROC-AUC: 0.531
+
+Decision Tree (max_depth=8)
+Confusion matrix:
+ [[788  13]
+ [104   0]]
+Precision: 0.0
+Recall: 0.0
+F1-score: 0.0
+ROC-AUC: 0.561
+
+COMPARISON
+Depth | F1-score | ROC-AUC
+    4 | 0.000    | 0.531
+    8 | 0.000    | 0.561
+
+Depth 4 has the better test F1-score (0.000).
